@@ -1,5 +1,5 @@
 # User-Profiling-and-Segmentation
-# User Profiling and Segmentation
+
 
 ### Overview  
 This project performs **user profiling and segmentation** using machine learning techniques to analyze user behavior and group users into meaningful segments for targeted marketing or personalization. It demonstrates a complete ML workflow including data preprocessing, exploratory data analysis, clustering, dimension reduction, visualization, and interpretation of user segments.
